@@ -39,8 +39,10 @@ public class CryptoDataToValidateMetadata implements Serializable {
     @NotNull(message = "Le informazioni sul componente principale devono essere valorizzate correttamente")
     private CryptoDataToValidateMetadataFile componentePrincipale = new CryptoDataToValidateMetadataFile();
 
+    @Valid
     private List<CryptoDataToValidateMetadataFile> sottoComponentiFirma = new ArrayList<>();
 
+    @Valid
     private List<CryptoDataToValidateMetadataFile> sottoComponentiMarca = new ArrayList<>();
 
     @Valid

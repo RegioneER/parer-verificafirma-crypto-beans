@@ -37,8 +37,10 @@ public class CryptoDataToValidate implements Serializable {
 
     private String uuid = UUID.randomUUID().toString();
 
+    @Valid
     private List<CryptoDocumentoVersato> sottoComponentiFirma = new ArrayList<>();
 
+    @Valid
     private List<CryptoDocumentoVersato> sottoComponentiMarca = new ArrayList<>();
 
     private CryptoProfiloVerifica profiloVerifica = CryptoProfiloVerifica.profiloDefault();

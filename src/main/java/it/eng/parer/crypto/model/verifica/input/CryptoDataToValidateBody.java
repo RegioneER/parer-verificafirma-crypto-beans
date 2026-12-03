@@ -13,6 +13,7 @@
 
 package it.eng.parer.crypto.model.verifica.input;
 
+import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 
 /**
@@ -22,6 +23,7 @@ import jakarta.validation.constraints.NotNull;
  */
 public class CryptoDataToValidateBody {
 
+    @Valid
     private CryptoDataToValidateMetadata metadata;
     @NotNull(message = "Necessario indicare l'elemento da verificare")
     private CryptoDataToValidateDataUri data;
